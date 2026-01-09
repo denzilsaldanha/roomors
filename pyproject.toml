@@ -1,0 +1,19 @@
+[project]
+name = "asx_reddit"
+version = "0.1.0"
+description = "Reddit ASX mentions data collection MVP"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "praw>=7.7.1",
+    "sqlalchemy>=2.0.0",
+    "psycopg[binary]>=3.1.0",
+    "pyyaml>=6.0.1",
+    "python-dotenv>=1.0.0",
+    "click>=8.1.0",
+]
+
+
+
+[tool.uv]
+dev-dependencies = []

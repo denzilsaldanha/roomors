@@ -1,0 +1,9 @@
+# Reddit ASX Mentions MVP Configuration
+
+# List of subreddits to track
+subreddits:
+  - ASX_Bets
+  - ausstocks
+
+# Number of days to backfill on first run
+backfill_days: 365
